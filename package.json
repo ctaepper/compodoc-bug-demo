@@ -25,6 +25,7 @@
     "@angular/cli": "~20.2.0",
     "@angular/compiler-cli": "~20.2.0",
     "@angular/language-service": "~20.2.0",
+    "@compodoc/compodoc": "^1.1.30",
     "@eslint/js": "^9.8.0",
     "@nx/angular": "21.5.2",
     "@nx/eslint": "21.5.2",
@@ -36,6 +37,7 @@
     "@swc-node/register": "~1.9.1",
     "@swc/core": "~1.5.7",
     "@swc/helpers": "~0.5.11",
+    "@twittwer/compodoc": "1.13.0",
     "@typescript-eslint/utils": "^8.40.0",
     "angular-eslint": "^20.2.0",
     "eslint": "^9.8.0",
@@ -48,5 +50,8 @@
   },
   "nx": {
     "includedScripts": []
+  },
+  "volta": {
+    "extends": "./volta.json"
   }
 }
