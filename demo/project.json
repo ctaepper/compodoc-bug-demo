@@ -1,0 +1,32 @@
+{
+  "name": "demo",
+  "$schema": "../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "demo/src",
+  "prefix": "lib",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "lint": {
+      "executor": "@nx/eslint:lint"
+    },
+    "compodoc": {
+      "executor": "@twittwer/compodoc:compodoc",
+      "outputs": ["{workspaceRoot}/libs/performance-data/web/ui/.documentation"],
+      "options": {
+        "tsConfig": "demo/tsconfig.doc.json",
+        "outputPath": "demo/.documentation",
+        "name": "demo",
+        "exportFormat": "html",
+        "workspaceDocs": false,
+        "theme": "gitbook",
+        "hideGenerator": true,
+        "disableCoverage": false,
+        "disableProtected": true,
+        "disableDomTree": true,
+        "serve": true,
+        "watch": true,
+        "port": 8080
+      }
+    }
+  }
+}

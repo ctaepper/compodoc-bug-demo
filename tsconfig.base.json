@@ -1,0 +1,9 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@compodoc-demo/demo": ["demo/src/index.ts"]
+    }
+  }
+}
